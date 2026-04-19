@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DFMS Website</title>
+     <link rel="icon" href="favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="apple-touch-icon" href="logo192.png" />
+      <meta
+      name="PnLAT Exness Website"
+      content="Profit n Loss Asset Tracker Exness Website"
+    />
+
+    <link rel="manifest" href="manifest.json" />
+    <meta name="google-adsense-account" content="ca-pub-9504296265783081">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        .transparent { background: rgba(0, 0, 255, 0); }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        .hero-gradient { background: radial-gradient(circle at top right, #f0f7ff 0%, #ffffff 100%); }
+        .ai-pulse { animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.5; } 100% { opacity: 1; } }
+        
+        /* Carousel Customization */
+        .swiper { width: 100%; max-width: 400px; padding-bottom: 30px; }
+        .swiper-slide { display: flex; justify-content: center; }
+        .swiper-pagination-bullet-active { background: #2563eb !important; }
+
+        /* Store Button Styling */
+        .store-btn {
+            display: flex;
+            align-items: center;
+            background: #0f172a;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            width: 180px;
+        }
+        .store-btn:hover {
+            transform: translateY(-3px);
+            background: #1e293b;
+        }
+    </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9504296265783081"
+     crossorigin="anonymous"></script>
+</head>
+<body class="bg-white text-slate-900 font-sans leading-normal tracking-normal">
+
+    <nav class="fixed w-full z-50 glass-card border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-black tracking-tighter text-blue-600">PnLAT<span class="text-yellow-500">Exness</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                <a href="#" class="hover:text-blue-600 transition">Home</a>
+                <a href="#features" class="hover:text-blue-600 transition">Features</a>
+                <a href="#thomas" class="hover:text-blue-600 transition">About</a>
+            </div>
+            <!-- <a href="#features" class="bg-blue-600 text-white px-6 py-2 rounded-full font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-200">Download Now</a> -->
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 hero-gradient">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-block px-4 py-1 rounded-full bg-blue-50 text-blue-600 text-sm font-bold mb-6">
+                    <i class="fas fa-microchip mr-2"></i> Powered by ThomasAI
+                </div>
+                <h1 class="text-5xl md:text-6xl font-black text-slate-900 leading-tight mb-6">
+                    Maximize Your <span class="text-blue-600 text-6xl">Trading Success</span>
+                </h1>
+                <p class="text-xl text-slate-600 mb-8 leading-relaxed">
+                    The first AI-powered data analytics application built exclusively for Exness traders. Track, analyze, and grow your portfolio without sharing login credentials.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <!-- <a href="https://drive.google.com/file/d/1mxEu4GylldyGS8dwh2lrbKqcILT4RCaif/view?usp=drivesdk" class="bg-blue-600 text-white text-center px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition shadow-xl shadow-blue-200">Get Started Free</a>
+                    <a href="#" class="border border-slate-200 text-center px-8 py-4 rounded-xl font-bold text-lg hover:bg-slate-50 transition">View Demo</a> -->
+                 <a href="https://drive.google.com/file/d/1mxEu4GyILdyGS8dwh2IrbKqILT4RCaIf/view?usp=drivesdk" target="_blank" class="store-btn">
+                        <i class="fab fa-google-play text-2xl mr-3"></i>
+                        <div class="text-left">
+                            <div class="text-[10px] uppercase leading-none">Download for</div>
+                            <div class="text-lg font-bold leading-none">Android</div>
+                        </div>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1mxEu4GyILdyGS8dwh2IrbKqILT4RCaIf/view?usp=drivesdk" target="_blank" class="store-btn">
+                        <i class="fab fa-apple text-3xl mr-3"></i>
+                        <div class="text-left">
+                            <div class="text-[10px] uppercase leading-none">Download for</div>
+                            <div class="text-lg font-bold leading-none">IOS</div>
+                        </div>
+                    </a>
+                    
+                </div>
+            </div>
+            
+            <div class="relative flex flex-col lg:flex-row items-center justify-center gap-8">
+                <div class="absolute -inset-4 bg-white rounded-full blur-3xl opacity-3x ai-pulse"></div>
+                
+                <div class="swiper mySwiper bg-white relative z-10">
+                    <div class="swiper-wrapper bg-white">
+                        <div class="swiper-slide bg-white">
+                            <img src="./images/Help1.png" alt="PnLAT App Screen 1" class="relative z-10 w-full max-w-sm mx-auto drop-shadow-2xl">
+                        </div>
+                        <div class="swiper-slide bg-white">
+                            <img src="./images/Help2.png" alt="PnLAT App Screen 2" class="relative z-10 w-full max-w-sm mx-auto drop-shadow-2xl">
+                        </div>
+                        <div class="swiper-slide bg-white">
+                            <img src="./images/Help3.png" alt="PnLAT App Screen 3" class="relative z-10 w-full max-w-sm mx-auto drop-shadow-2xl">
+                        </div>
+                        <div class="swiper-slide bg-white">
+                            <img src="./images/Help4.png" alt="PnLAT App Screen 4" class="relative z-10 w-full max-w-sm mx-auto drop-shadow-2xl">
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+                <!-- <div id="downloads" class="flex flex-row lg:flex-col gap-4 z-20">
+                    <a href="https://drive.google.com/file/d/1mxEu4GylldyGS8dwh2lrbKqcILT4RCaif/view?usp=drivesdk" target="_blank" class="store-btn">
+                        <i class="fab fa-apple text-3xl mr-3"></i>
+                        <div class="text-left">
+                            <div class="text-[10px] uppercase leading-none">Download for</div>
+                            <div class="text-lg font-bold leading-none">IOS</div>
+                        </div>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1mxEu4GyILdyGS8dwh2IrbKqILT4RCaIf/view?usp=drivesdk" target="_blank" class="store-btn">
+                        <i class="fab fa-google-play text-2xl mr-3"></i>
+                        <div class="text-left">
+                            <div class="text-[10px] uppercase leading-none">Download for</div>
+                            <div class="text-lg font-bold leading-none">Android</div>
+                        </div>
+                    </a>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4">Institutional Tools for Individual Traders</h2>
+            <p class="text-slate-600">Everything you need to stop guessing and start winning.</p>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl transition group">
+                <div class="w-14 h-14 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                    <i class="fas fa-file-csv"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">CSV Import</h3>
+                <p class="text-slate-600">Import history from your Exness Personal Area. No login credentials or MT4/5 passwords required.</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl transition group">
+                <div class="w-14 h-14 bg-yellow-50 text-yellow-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-yellow-500 group-hover:text-white transition">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Real-time Analytics</h3>
+                <p class="text-slate-600">Monitor win ratios, consistency, and psychology metrics with high-fidelity graphic charts.</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl transition group">
+                <div class="w-14 h-14 bg-green-50 text-green-600 rounded-2xl flex items-center justify-center text-2xl mb-6 group-hover:bg-green-600 group-hover:text-white transition">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Thomas AI Intelligence</h3>
+                <p class="text-slate-600">Deep insights from AITHOMAS. Identify your best asset classes and session performance instantly.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="thomas" class="py-24">
+        <div class="max-w-5xl mx-auto px-6 bg-slate-900 rounded-[3rem] p-12 text-white relative overflow-hidden">
+            <div class="relative z-10 flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold mb-6 italic text-blue-400 font-serif">"I analyze data & give information."</h2>
+                    <p class="text-slate-400 text-lg mb-8 leading-relaxed">
+                        ThomasAI is your personalized risk manager. He calculates your Profit Factor, identifies your "Leak Pairs", and provides institutional-grade feedback on every trade.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center space-x-3 text-slate-300">
+                            <i class="fas fa-check-circle text-blue-500"></i>
+                            <span>Advanced analytics model</span>
+                        </li>
+                        <li class="flex items-center space-x-3 text-slate-300">
+                            <i class="fas fa-check-circle text-blue-500"></i>
+                            <span>Psychology-based optimization</span>
+                        </li>
+                         <li class="flex items-center space-x-3 text-slate-300">
+                            <i class="fas fa-check-circle text-blue-500"></i>
+                            <span>Newsfeed</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 bg-slate-800 p-8 rounded-3xl border border-slate-700 shadow-2xl">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        <span class="text-xs text-slate-500 ml-2 uppercase tracking-widest font-bold">ThomasAI </span>
+                    </div>
+                    <p class="text-blue-400 font-mono mb-4">>>> Analysis Complete: Market Master</p>
+                    <p class="text-slate-300 italic leading-relaxed">
+Current metrics show an expectancy of volume in your risked assets. Optimize capital allocation by scaling positions                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center">
+        <h2 class="text-4xl font-bold mb-8">Ready to evolve?</h2>
+        <a href="#" class="inline-block bg-yellow-500 text-slate-900 px-12 py-5 rounded-2xl font-black text-xl hover:scale-105 transition shadow-2xl shadow-yellow-100 mb-12">
+            Download PnLAT Exness
+        </a>
+        <div class="max-w-7xl mx-auto px-6 border-t border-slate-100 pt-12 text-slate-500 text-sm">
+            <p>&copy; <span id="year"></span> ninesoftlabs. </p>
+        </div>
+    </footer>
+
+     <script async="async" data-cfasync="false" src="https://robeheadlong.com/1585b3f75cde0fa48802d49a9c4ef5c1/invoke.js"></script>
+
+<div id="container-1585b3f75cde0fa48802d49a9c4ef5c1"></div> 
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- Cloudflare Web Analytics -->
+ <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "de28fa9488054c038402b5dc0130fafc"}'></script>
+ <!-- End Cloudflare Web Analytics -->
+
+    <script>
+        // Swiper Initialization
+        const swiper = new Swiper('.mySwiper', {
+            loop: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            effect: 'fade',
+            fadeEffect: {
+                crossFade: true
+            },
+        });
+
+        // Dynamic Footer Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
